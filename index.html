@@ -5,7 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Let's OriOri offers an English-friendly origami workshop in Tokyo. Fold Japanese crafts, enjoy a hands-on cultural experience, and take home your creations.">
   <meta name="theme-color" content="#b83a32">
-  <meta property="og:site_name" content="Let's OriOri Official Site">
+  <link rel="icon" href="./favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <link rel="manifest" href="./site.webmanifest">
+  <meta property="og:site_name" content="Let's OriOri">
   <meta property="og:title" content="Let's OriOri | Origami Workshop Tokyo">
   <meta property="og:description" content="Fold your own memories of Japan with Let's OriOri in a hands-on Tokyo origami workshop.">
   <meta property="og:type" content="website">
@@ -14,15 +20,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "Let's OriOri Official Site",
-  "alternateName": ["Let's OriOri", "Lets OriOri"],
-  "url": "https://gengenki1005-arch.github.io/letsoriori-workshop/"
-}
-</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -31,9 +28,6 @@
       <img class="brand-mark brand-mark-image" src="./images/インスタグラムのアイコン写真.jpg" alt="">
       <span><strong>Origami Workshop</strong><small>Let's OriOri</small></span>
     </a>
-    <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
-      <span></span><span></span><span></span>
-    </button>
     <nav class="main-nav" id="main-nav" aria-label="Main navigation">
       <a href="#home" data-i18n="navHome">Home</a>
       <a href="#workshop" data-i18n="navWorkshop">Workshop</a>
@@ -47,6 +41,9 @@
       <button class="language-button" type="button" aria-label="Switch language">EN / JP</button>
       <a class="button button-small js-book" href="https://peatix.com/event/5311605" target="_blank" rel="noopener noreferrer" data-i18n="bookNow">Book Now</a>
     </div>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
   </header>
 
   <main id="main">
@@ -65,7 +62,7 @@
         <ul class="hero-trust">
           <li><strong>¥3,500</strong><span data-i18n="perPerson">per person</span></li>
           <li><strong>90 min</strong><span data-i18n="duration">experience</span></li>
-          <li><strong>All ages</strong><span data-i18n="welcome">welcome</span></li>
+          <li><strong data-i18n="ageRange">Ages 4+</strong><span data-i18n="welcome">welcome</span></li>
         </ul>
       </div>
     </section>
@@ -144,24 +141,25 @@
           <div class="schedule-buffer"><span data-i18n="scheduleBuffer">Transition and flexibility buffer</span><time datetime="PT10M">10 <span data-i18n="minuteUnit">min</span></time></div>
         </div>
         <aside class="details-card">
-          <p class="eyebrow">EVENT DETAILS</p>
+          <p class="eyebrow" data-i18n="eventDetailsEyebrow">EVENT DETAILS</p>
           <dl>
-            <div><dt>Date</dt><dd id="detailDate">February 8, 2027</dd></div>
-            <div><dt>Time</dt><dd id="detailTime">13:00–14:30</dd></div>
-            <div><dt>Place</dt><dd id="detailVenue">Akihabara Lounge</dd></div>
-            <div><dt>Address</dt><dd id="detailAddress">4-6 Saida Building, Kanda-Sakumacho, Chiyoda-ku, Tokyo 101-0025</dd></div>
-            <div><dt>Price</dt><dd id="detailPrice">¥3,500 / person</dd></div>
-            <div><dt>Capacity</dt><dd id="detailCapacity">20 people</dd></div>
-            <div><dt>Language</dt><dd>English-friendly support</dd></div>
-            <div><dt>Booking deadline</dt><dd id="detailDeadline">Card, PayPal, and bank transfer: until 13:00 on the event date. Convenience store / ATM: one day before the event.</dd></div>
+            <div><dt data-i18n="detailDateLabel">Date</dt><dd id="detailDate">February 8, 2027</dd></div>
+            <div><dt data-i18n="detailTimeLabel">Time</dt><dd id="detailTime">13:00–14:30</dd></div>
+            <div><dt data-i18n="detailPlaceLabel">Place</dt><dd id="detailVenue">Akihabara Lounge</dd></div>
+            <div><dt data-i18n="detailAddressLabel">Address</dt><dd id="detailAddress">4-6 Saida Building, Kanda-Sakumacho, Chiyoda-ku, Tokyo 101-0025</dd></div>
+            <div><dt data-i18n="detailPriceLabel">Price</dt><dd id="detailPrice">¥3,500 / person</dd></div>
+            <div><dt data-i18n="detailCapacityLabel">Capacity</dt><dd id="detailCapacity">20 people</dd></div>
+            <div><dt data-i18n="detailLanguageLabel">Language</dt><dd data-i18n="detailLanguageValue">English-friendly support</dd></div>
+            <div><dt data-i18n="detailAgeLabel">Target age</dt><dd data-i18n="detailAgeValue">Ages 4+</dd></div>
+            <div><dt data-i18n="detailDeadlineLabel">Booking deadline</dt><dd id="detailDeadline">Card, PayPal, and bank transfer: until 13:00 on the event date. Convenience store / ATM: one day before the event.</dd></div>
           </dl>
-          <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%80%92101-0025%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%A5%9E%E7%94%B0%E4%BD%90%E4%B9%85%E9%96%93%E7%94%BA4-6%20%E9%BD%8B%E7%94%B0%E3%83%93%E3%83%AB" target="_blank" rel="noopener">Open in Google Maps ↗</a>
+          <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%80%92101-0025%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%A5%9E%E7%94%B0%E4%BD%90%E4%B9%85%E9%96%93%E7%94%BA4-6%20%E9%BD%8B%E7%94%B0%E3%83%93%E3%83%AB" target="_blank" rel="noopener" data-i18n="openInMaps">Open in Google Maps ↗</a>
         </aside>
       </div>
       <div class="included">
-        <h3>Everything you need is provided.</h3>
+        <h3 data-i18n="includedTitle">Everything you need is provided.</h3>
         <ul>
-          <li>Origami paper & materials</li><li>Step-by-step staff support</li><li>Workshop participation</li><li>Take-home artworks</li><li>Venue access</li><li>Future AR experience access</li>
+          <li data-i18n="included1">Origami paper &amp; materials</li><li data-i18n="included2">Step-by-step staff support</li><li data-i18n="included3">Workshop participation</li><li data-i18n="included4">Take-home artworks</li><li data-i18n="included5">Venue access</li><li data-i18n="included6">Future AR experience access</li>
         </ul>
       </div>
         </div>
@@ -170,8 +168,8 @@
 
     <section class="access section" aria-labelledby="access-title">
       <div class="section-heading">
-        <p class="eyebrow">OUR VENUE</p>
-        <h2 id="access-title">Akihabara Lounge.</h2>
+        <p class="eyebrow" data-i18n="venueEyebrow">OUR VENUE</p>
+        <h2 id="access-title" data-i18n="venueTitle">Akihabara Lounge.</h2>
       </div>
       <div class="access-layout">
         <figure class="venue-photo" aria-label="Akihabara Lounge photo gallery">
@@ -184,34 +182,39 @@
               <img src="./images/akihabara-lounge.webp"
                    alt="Interior of Akihabara Lounge with lounge seating and workshop tables, photo 2">
             </div>
+            <div class="venue-slide" aria-hidden="true" hidden>
+              <img src="./images/akihabara-lounge-exterior.jpg"
+                   alt="Exterior of Akihabara Lounge in Saita Building, photo 3">
+            </div>
             <button class="venue-arrow venue-arrow-previous" type="button" aria-label="Previous venue photo">‹</button>
             <button class="venue-arrow venue-arrow-next" type="button" aria-label="Next venue photo">›</button>
           </div>
           <div class="venue-photo-footer">
-            <figcaption>Inside Akihabara Lounge</figcaption>
+            <figcaption data-i18n="venueCaption">Inside Akihabara Lounge</figcaption>
             <div class="venue-dots" role="group" aria-label="Choose a venue photo">
-              <button type="button" aria-label="Show photo 1 of 2" aria-current="true"></button>
-              <button type="button" aria-label="Show photo 2 of 2" aria-current="false"></button>
+              <button type="button" aria-label="Show photo 1 of 3" aria-current="true"></button>
+              <button type="button" aria-label="Show photo 2 of 3" aria-current="false"></button>
+              <button type="button" aria-label="Show photo 3 of 3" aria-current="false"></button>
             </div>
           </div>
         </figure>
         <div class="venue-copy">
-          <p>Settle into a bright, welcoming space in the heart of Akihabara. Akihabara Lounge is a comfortable setting to slow down, fold together, and enjoy a hands-on Japanese cultural experience.</p>
+          <p data-i18n="venueDescription">Settle into a bright, welcoming space in the heart of Akihabara. Akihabara Lounge is a comfortable setting to slow down, fold together, and enjoy a hands-on Japanese cultural experience.</p>
           <address>〒101-0025 東京都千代田区神田佐久間町4-6 齋田ビル</address>
-          <h3>Easy to reach</h3>
+          <h3 data-i18n="venueAccessTitle">Easy to reach</h3>
           <div class="station-list">
-            <article><strong>JR Yamanote Line</strong><span>Akihabara · 4 min walk</span></article>
-            <article><strong>Tokyo Metro Hibiya Line</strong><span>Akihabara · 4 min walk</span></article>
-            <article><strong>Tsukuba Express</strong><span>Akihabara · 4 min walk</span></article>
-            <article><strong>Toei Shinjuku Line</strong><span>Iwamotocho · 7 min walk</span></article>
-            <article><strong>JR Chuo-Sobu / Toei Asakusa</strong><span>Asakusabashi · 6–7 min walk</span></article>
+            <article><strong data-i18n="lineYamanote">JR Yamanote Line</strong><span data-i18n="walkAkihabara4">Akihabara · 4 min walk</span></article>
+            <article><strong data-i18n="lineHibiya">Tokyo Metro Hibiya Line</strong><span data-i18n="walkAkihabara4">Akihabara · 4 min walk</span></article>
+            <article><strong data-i18n="lineTsukuba">Tsukuba Express</strong><span data-i18n="walkAkihabara4">Akihabara · 4 min walk</span></article>
+            <article><strong data-i18n="lineShinjuku">Toei Shinjuku Line</strong><span data-i18n="walkIwamotocho7">Iwamotocho · 7 min walk</span></article>
+            <article><strong data-i18n="lineChuoAsakusa">JR Chuo-Sobu / Toei Asakusa</strong><span data-i18n="walkAsakusabashi6">Asakusabashi · 6–7 min walk</span></article>
           </div>
         </div>
       </div>
       <aside class="venue-notice" aria-label="Important venue information">
-        <p>Please make sure you visit the correct venue.</p>
-        <p>There are several event spaces in the Akihabara area with similar names, including 'Akihabara Lounge 2nd' and 'TCG LOUNGE Akihabara.'</p>
-        <p>Our workshop is held <strong>at Akihabara Lounge</strong>. Please check the address and map below carefully before heading to the venue.</p>
+        <p data-i18n="venueNotice1">Please make sure you visit the correct venue.</p>
+        <p data-i18n="venueNotice2">There are several event spaces in the Akihabara area with similar names, including 'Akihabara Lounge 2nd' and 'TCG LOUNGE Akihabara.'</p>
+        <p data-i18n="venueNotice3">Our workshop is held <strong>at Akihabara Lounge</strong>. Please check the address and map below carefully before heading to the venue.</p>
       </aside>
       <div class="venue-map">
         <iframe
@@ -396,16 +399,16 @@
 
     <section class="team section" id="team">
       <div class="section-heading">
-        <p class="eyebrow">MEET OUR TEAM</p>
-        <h2>Hosts who share the joy of making.</h2>
+        <p class="eyebrow" data-i18n="teamEyebrow">MEET OUR TEAM</p>
+        <h2 data-i18n="teamTitle">Hosts who share the joy of making.</h2>
       </div>
       <div class="team-layout">
-        <div class="team-photo"><span>TEAM PHOTO</span><small>Placeholder · replace with approved host photo</small></div>
+        <div class="team-photo"><span data-i18n="teamPhotoLabel">TEAM PHOTO</span><small data-i18n="teamPhotoNote">Placeholder · replace with approved host photo</small></div>
         <div class="team-story">
-          <p class="eyebrow">WHY WE STARTED</p>
+          <p class="eyebrow" data-i18n="teamStoryEyebrow">WHY WE STARTED</p>
           <h3 data-i18n="teamMissionTitle">To offer the most enjoyable origami experience in Japan.</h3>
-          <p>We created this workshop to help international visitors enjoy Japanese culture in a genuine, friendly and memorable way. Origami is perfect for every generation—simple enough to begin, rich enough to keep discovering.</p>
-          <p>We go beyond folding a piece of paper: your work can become part of a landscape, move through AR, and carry a memory of your journey.</p>
+          <p data-i18n="teamStory1">We created this workshop to help international visitors enjoy Japanese culture in a genuine, friendly and memorable way. Origami is perfect for every generation—simple enough to begin, rich enough to keep discovering.</p>
+          <p data-i18n="teamStory2">We go beyond folding a piece of paper: your work can become part of a landscape, move through AR, and carry a memory of your journey.</p>
           <div class="team-card" id="teamCard">
             <a class="team-instagram" href="https://www.instagram.com/lets_oriori/" target="_blank" rel="noopener noreferrer">
               <img src="./images/インスタグラムのアイコン写真.jpg" alt="Colorful origami kusudama, the Let's OriOri Instagram profile image" loading="lazy" decoding="async">
@@ -419,72 +422,73 @@
 
     <section class="faq section" id="faq">
       <div class="section-heading">
-        <p class="eyebrow">QUESTIONS BEFORE YOU BOOK</p>
-        <h2>Frequently asked questions.</h2>
+        <p class="eyebrow" data-i18n="faqEyebrow">QUESTIONS BEFORE YOU BOOK</p>
+        <h2 data-i18n="faqTitle">Frequently asked questions.</h2>
       </div>
       <div class="faq-list is-collapsed" id="faqList">
-        <details><summary>Do I need any origami experience?</summary><p>No. Beginners are welcome, and hosts provide step-by-step support.</p></details>
-        <details><summary>Is the workshop suitable for children?</summary><p>Yes, families are especially welcome. Children should participate under the care of a parent or guardian.</p></details>
-        <details><summary>Can adults participate without children?</summary><p>Absolutely. The workshop is designed for travelers of every age and group type.</p></details>
-        <details><summary>Can I join alone?</summary><p>Yes. Solo travelers are welcome, and it is also a friendly way to meet fellow visitors.</p></details>
-        <details><summary>Is the workshop conducted in English?</summary><p>English-friendly explanation and support are planned. Final language support will be confirmed in the booking information.</p></details>
-        <details><summary>Are origami materials provided?</summary><p>Yes, paper and workshop materials are included in the participation fee.</p></details>
-        <details><summary>Can I take my origami home?</summary><p>Yes. You can take the works you complete home as travel souvenirs.</p></details>
-        <details><summary>What should I bring?</summary><p>Please bring a small bag or folder if you have space. A smartphone is optional until the AR feature is ready.</p></details>
-        <details><summary>How long does the workshop last?</summary><p>Approximately 90 minutes, from 13:00 to 14:30, though it may finish earlier depending on the group.</p></details>
-        <details><summary>What happens if I cannot finish?</summary><p>The host can adapt the model or help you complete it with the time available.</p></details>
+        <details><summary data-i18n="faqQ1">Do I need any origami experience?</summary><p data-i18n="faqA1">No. Beginners are welcome, and hosts provide step-by-step support.</p></details>
+        <details><summary data-i18n="faqQ2">Is the workshop suitable for children?</summary><p data-i18n="faqA2">Yes, families are especially welcome. Children should participate under the care of a parent or guardian.</p></details>
+        <details><summary data-i18n="faqQ3">Can adults participate without children?</summary><p data-i18n="faqA3">Absolutely. The workshop is designed for travelers of every age and group type.</p></details>
+        <details><summary data-i18n="faqQ4">Can I join alone?</summary><p data-i18n="faqA4">Yes. Solo travelers are welcome, and it is also a friendly way to meet fellow visitors.</p></details>
+        <details><summary data-i18n="faqQ5">Is the workshop conducted in English?</summary><p data-i18n="faqA5">English-friendly explanation and support are planned. Final language support will be confirmed in the booking information.</p></details>
+        <details><summary data-i18n="faqQ6">Are origami materials provided?</summary><p data-i18n="faqA6">Yes, paper and workshop materials are included in the participation fee.</p></details>
+        <details><summary data-i18n="faqQ7">Can I take my origami home?</summary><p data-i18n="faqA7">Yes. You can take the works you complete home as travel souvenirs.</p></details>
+        <details><summary data-i18n="faqQ8">What should I bring?</summary><p data-i18n="faqA8">Please bring a small bag or folder if you have space. A smartphone is optional until the AR feature is ready.</p></details>
+        <details><summary data-i18n="faqQ9">How long does the workshop last?</summary><p data-i18n="faqA9">Approximately 90 minutes, from 13:00 to 14:30, though it may finish earlier depending on the group.</p></details>
+        <details><summary data-i18n="faqQ10">What happens if I cannot finish?</summary><p data-i18n="faqA10">The host can adapt the model or help you complete it with the time available.</p></details>
         <details><summary data-i18n="faqLateQuestion">What happens if I am late?</summary><p data-i18n="faqLateAnswer">If you are running late, please notify us via Peatix message or our inquiry email as soon as possible. As long as your booking is confirmed, you may join the workshop at any time during the scheduled session (13:00–14:30) after checking in. However, please note that depending on your arrival time, you may not be able to experience all parts of the program (we will provide origami paper/guides so you can finish at home). Please also note that late arrivals are not eligible for partial refunds, session extensions, or rescheduling.</p></details>
-        <details><summary>What happens if I need to cancel?</summary><p>Please cancel through Peatix and notify the host as instructed by the booking platform. Final policy details are to be confirmed.</p></details>
-        <details><summary>Can parents participate with their children?</summary><p>Yes. Parents and children can fold and enjoy the workshop together.</p></details>
-        <details><summary>Do I need a smartphone for AR?</summary><p>The AR feature is currently planned but not live. A smartphone will be needed for it when available.</p></details>
+        <details><summary data-i18n="faqQ12">What happens if I need to cancel?</summary><p data-i18n="faqA12">Please cancel through Peatix according to the cancellation policy and contact the host through Peatix or email if needed.</p></details>
+        <details><summary data-i18n="faqQ13">Can parents participate with their children?</summary><p data-i18n="faqA13">Yes. Parents and children can fold and enjoy the workshop together.</p></details>
+        <details><summary data-i18n="faqQ14">Do I need a smartphone for AR?</summary><p data-i18n="faqA14">A smartphone is needed to view the AR experience. The workshop will provide the AR link and the prepared recognition crane.</p></details>
       </div>
       <button class="faq-toggle" type="button" aria-expanded="false" aria-controls="faqList" data-i18n="faqShowMore">Show More FAQs ▾</button>
     </section>
 
     <section class="reviews section" id="reviews">
       <div class="section-heading">
-        <p class="eyebrow">PARTICIPANT STORIES</p>
-        <h2>Reviews will appear after the first workshop.</h2>
+        <p class="eyebrow" data-i18n="reviewsEyebrow">PARTICIPANT STORIES</p>
+        <h2 data-i18n="reviewsTitle">Reviews will appear after the first workshop.</h2>
       </div>
       <div class="review-placeholder">
         <span>“”</span>
-        <p>We are not publishing fictional reviews. Participant feedback and approved photos will be added here after an experience has taken place.</p>
+        <p data-i18n="reviewsText">We are not publishing fictional reviews. Participant feedback and approved photos will be added here after an experience has taken place.</p>
       </div>
     </section>
 
     <section class="contact section" id="contact">
       <div class="contact-copy">
-        <p class="eyebrow">READY TO JOIN?</p>
-        <h2>Create a memory of Japan.</h2>
-        <p>Book through our Peatix event page. Payments are handled by Peatix.</p>
-        <a class="button js-book" href="https://peatix.com/event/5311605" target="_blank" rel="noopener noreferrer">Book Now</a>
+        <p class="eyebrow" data-i18n="contactEyebrow">READY TO JOIN?</p>
+        <h2 data-i18n="contactTitle">Create a memory of Japan.</h2>
+        <p data-i18n="contactText">Book through our Peatix event page. Payments are handled by Peatix.</p>
+        <a class="button js-book" href="https://peatix.com/event/5311605" target="_blank" rel="noopener noreferrer" data-i18n="bookNow">Book Now</a>
       </div>
       <div class="contact-info">
-        <h3>Contact</h3>
-        <dl><div><dt>Email</dt><dd id="contactEmail"><a href="mailto:tanakagen659@gmail.com">tanakagen659@gmail.com</a></dd></div><div><dt>Instagram</dt><dd id="instagramLink"><a href="https://www.instagram.com/lets_oriori?knvt=aHJnaW51bmk2" target="_blank" rel="noopener noreferrer">@lets_oriori ↗</a></dd></div></dl>
-        <p class="booking-note">Reservations and payment are handled on <a href="https://peatix.com/event/5311605" target="_blank" rel="noopener noreferrer">Peatix</a>.</p>
+        <h3 data-i18n="contactHeading">Contact</h3>
+        <dl><div><dt data-i18n="emailLabel">Email</dt><dd id="contactEmail"><a href="mailto:tanakagen659@gmail.com">tanakagen659@gmail.com</a></dd></div><div><dt>Instagram</dt><dd id="instagramLink"><a href="https://www.instagram.com/lets_oriori?knvt=aHJnaW51bmk2" target="_blank" rel="noopener noreferrer">@lets_oriori ↗</a></dd></div></dl>
+        <p class="booking-note"><span data-i18n="bookingNote">Reservations and payment are handled on</span> <a href="https://peatix.com/event/5311605" target="_blank" rel="noopener noreferrer">Peatix</a>.</p>
       </div>
     </section>
 
     <section class="legal section" aria-label="Legal information">
       <div class="legal-grid">
-        <article><h2>Legal Notice / Business Disclosure</h2><p class="legal-ja" lang="ja">特定商取引法に基づく表記</p><button type="button" class="legal-trigger" data-modal="legal">View details</button></article>
-        <article><h2>Privacy Policy</h2><p class="legal-ja" lang="ja">プライバシーポリシー</p><button type="button" class="legal-trigger" data-modal="privacy">View policy</button></article>
-        <article><h2>Terms &amp; Cancellation</h2><p class="legal-ja" lang="ja">利用規約・キャンセル</p><button type="button" class="legal-trigger" data-modal="terms">View terms</button></article>
+        <article><h2 data-i18n="legalTitle">Legal Notice / Business Disclosure</h2><p class="legal-ja" lang="ja" data-i18n="legalSubtitle">特定商取引法に基づく表記</p><button type="button" class="legal-trigger" data-modal="legal" data-i18n="legalView">View details</button></article>
+        <article><h2 data-i18n="privacyTitle">Privacy Policy</h2><p class="legal-ja" lang="ja" data-i18n="privacySubtitle">プライバシーポリシー</p><button type="button" class="legal-trigger" data-modal="privacy" data-i18n="privacyView">View policy</button></article>
+        <article><h2 data-i18n="termsTitle">Terms &amp; Cancellation</h2><p class="legal-ja" lang="ja" data-i18n="termsSubtitle">利用規約・キャンセル</p><button type="button" class="legal-trigger" data-modal="terms" data-i18n="termsView">View terms</button></article>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <a class="brand footer-brand" href="#top" aria-label="Let's OriOri home"><img class="brand-mark brand-mark-image" src="./images/インスタグラムのアイコン写真.jpg" alt=""><span><strong>Origami Workshop</strong><small>Let's OriOri</small></span></a>
-    <p>Traditional craft. Modern memory.</p>
-    <div class="footer-links"><a href="#workshop">Workshop</a><a href="#faq">FAQ</a><a href="#contact">Contact</a><a href="#top" aria-label="Back to top">↑</a></div>
+    <p data-i18n="footerTagline">Traditional craft. Modern memory.</p>
+    <div class="footer-links"><a href="#workshop" data-i18n="navWorkshop">Workshop</a><a href="#faq" data-i18n="navFaq">FAQ</a><a href="#contact" data-i18n="navContact">Contact</a><a href="#top" aria-label="Back to top" data-i18n-aria-label="backToTop">↑</a></div>
   </footer>
 
   <dialog class="modal legal-modal" id="legalModal">
-    <button class="modal-close legal-modal-close" type="button" aria-label="Close">Close ×</button>
+    <button class="modal-close legal-modal-close" type="button" aria-label="Close" data-i18n="legalClose">Close ×</button>
     <div id="legalModalContent"></div>
   </dialog>
   <script src="config.js"></script>
   <script src="script.js"></script>
 </body>
+</html>
